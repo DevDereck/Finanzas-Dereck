@@ -103,7 +103,7 @@ function AuthScreen({ initialError = "" }: { initialError?: string }) {
           <p>Un espacio tranquilo para entender tus gastos y sentirte bien con tus decisiones.</p>
         </div>
         <div className="auth-quote"><span>“</span><p>El primer paso para llegar a algún lugar es decidir que no vas a quedarte donde estás.</p><small>— J. P. Morgan</small></div>
-        <span className="auth-copyright">Hecho para vivir con más calma · 2025</span>
+        <span className="auth-copyright">Hecho para vivir con más calma</span>
       </section>
       <section className="auth-main">
         <div className="auth-mobile-brand"><a className="brand" href="#"><span className="brand-mark"><Wallet size={19} /></span>saldo<span className="brand-period">.</span></a></div>
