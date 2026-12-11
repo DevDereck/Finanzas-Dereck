@@ -1,6 +1,6 @@
 # Saldo
 
-Una app sencilla y adaptable para registrar, editar, buscar y eliminar gastos. Las cuentas y los gastos se sincronizan entre dispositivos con Supabase; las políticas de seguridad aseguran que cada persona solo acceda a sus propios movimientos.
+Una app sencilla y adaptable para registrar, editar, buscar y eliminar gastos, además de crear objetivos con un presupuesto máximo y ver cuánto queda conforme se asignan gastos. Las cuentas, gastos y objetivos se sincronizan entre dispositivos con Supabase; las políticas de seguridad aseguran que cada persona solo acceda a sus propios datos.
 
 La moneda inicial es el colón costarricense (CRC).
 
@@ -24,6 +24,8 @@ La moneda inicial es el colón costarricense (CRC).
 5. Inicia la app: `npm run dev`.
 
 Sin las variables de Supabase, la app muestra una guía de configuración; no guarda datos localmente ni finge que están sincronizados.
+
+Para una instalación existente, ejecuta también la migración [`supabase/migrations/20261211000000_goals.sql`](./supabase/migrations/20261211000000_goals.sql) en el SQL Editor para agregar la tabla de objetivos y su relación con los gastos.
 
 ## Publicar en Vercel
 
